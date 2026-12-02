@@ -15,3 +15,6 @@ To get ROS2 and rpicam running in docker we used this: https://github.com/nagtsn
 For micro ROS we used: https://robotcopper.github.io/micro-ROS/
 ### GPS
 To get micro ROS running on esp i use: https://robotcopper.github.io/micro-ROS/
+
+### Kalman
+Kalman is implemented using [this](https://www.geeksforgeeks.org/python/kalman-filter-in-python/) guide.
