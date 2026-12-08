@@ -19,3 +19,4 @@ date: 2026-12-08
 - [ ] Display slew rate of the gimbal
 - [ ] Display coordinates or have minimap showing current gps locations.
 - [ ] User can click on tracked rhino and choose them for RE-ID.
+- [ ] There should be a box on the that visualises the fov of the HQ cam.
