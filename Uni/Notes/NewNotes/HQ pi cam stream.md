@@ -19,6 +19,22 @@ To stream the camera on wifi, we use this command with the ip being the ip of th
 ```bash
 rpicam-vid -n -t 0   --codec yuv420   --width 1280 --height 720   --framerate 30   -o - | ffmpeg -f rawvideo   -pixel_format yuv420p   -video_size 1280x720   -framerate 30   -i pipe:0   -c:v libx264   -preset ultrafast   -tune zerolatency   -b:v 2M   -f mpegts   "udp://192.168.0.193:8080?pkt_size=1316"
 ```
+or on PI OS
+
+```bas
+sudo apt install ffmpeg libavcodec-extra
+sudo apt install rpicam-apps-encoder ffmpeg
+```
+
+
+```bash
+rpicam-vid -t 0 -n \
+  --camera 0 \
+  --codec libav \
+  --libav-format mpegts \
+  --low-latency \
+  -o "udp://192.168.0.193:5000"
+```
 
 To view the stream on the laptop, we us VLC with:
 ```bash
