@@ -7,7 +7,9 @@ lecture: null
 date: 2026-10-20
 ---
 #### Definition
-The CMD5 has been flashed with ubuntu 24 server LTS. And since the pi runs ubuntu 24, we need to build the rpi cam drivers manually using this [guide](https://dev.to/minindu_pasan_8f0e03c1063/how-to-setup-raspberry-pi-camera-module-3-on-ubuntu-2404-4pme). Rpicam does not ave libnav or hardware encoding for the CMD5, so we force it with ffmpeg.
+The CMD5 has been flashed with ubuntu 24 server LTS. And since the pi runs ubuntu 24, we need to build the rpi cam drivers manually using this [guide](https://dev.to/minindu_pasan_8f0e03c1063/how-to-setup-raspberry-pi-camera-module-3-on-ubuntu-2404-4pme). Rpicam does not ave libnav or hardware encoding for the CMD5, so we force it with ffmpeg. CM5 is now running pi-OS to enable support for both cameras.
+
+Maybe an fpga could be used for hardware accelerating image encoding for the 
 
 This line has to be added to the /etc/firmware/config.txt for the camera to be detected:
 ```bash
